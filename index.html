@@ -273,13 +273,13 @@ section { padding: 5rem 4rem; }
 .sl { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 4rem; }
 .st {
   font-family: var(--display);
-  font-size: clamp(1.7rem, 3.2vw, 2.6rem);
-  font-weight: 700; letter-spacing: -0.025em; line-height: 1;
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  font-weight: 700; letter-spacing: -0.02em; line-height: 1;
   color: #fff;
   background: linear-gradient(135deg, var(--emerald) 0%, #0f3d2c 100%);
-  padding: 0.8rem 1.6rem; border-radius: 4px;
+  padding: 0.7rem 1.4rem; border-radius: 4px;
   display: inline-block;
-  box-shadow: 0 6px 20px rgba(26,92,69,0.18);
+  box-shadow: 0 5px 16px rgba(26,92,69,0.15);
 }
 .st em { font-weight: 400; color: var(--gold); }
 
@@ -331,10 +331,11 @@ section { padding: 5rem 4rem; }
   color: var(--mist); margin-bottom: 2.6rem; max-width: 460px; line-height: 1.6;
 }
 .research-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
+  display: grid; grid-template-columns: 1fr;
   gap: 1.5rem; align-items: stretch;
 }
 .rp {
+  max-width: 560px;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -396,57 +397,61 @@ section { padding: 5rem 4rem; }
 
 /* EDUCATION */
 #education {
-  background: var(--cream-dark); padding: 4.5rem 4rem;
+  background: var(--cream-dark); padding: 3.5rem 4rem;
 }
-.edu-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.edu-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .edu-c {
   background: #fff;
   border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 3rem 2.8rem;
+  border-radius: 8px;
+  padding: 2.1rem 1.9rem;
   position: relative; overflow: hidden;
-  transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
 }
 .edu-c::before {
   content: ''; position: absolute;
-  top: 0; left: 0; right: 0; height: 3px;
+  top: 0; left: 0; right: 0; height: 2px;
   background: linear-gradient(90deg, var(--emerald), var(--emerald-lt));
   transform: scaleX(0); transform-origin: left;
   transition: transform 0.4s ease;
 }
 .edu-c:hover::before { transform: scaleX(1); }
 .edu-c:hover {
-  box-shadow: 0 12px 40px rgba(26,92,69,0.1);
-  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(26,92,69,0.08);
+  transform: translateY(-2px);
   border-color: var(--emerald-pale);
 }
 .edu-tag {
-  font-family: var(--body); font-size: 0.7rem; font-weight: 300;
-  letter-spacing: 0.16em; text-transform: uppercase;
+  font-family: var(--body); font-size: 0.65rem; font-weight: 400;
+  letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--emerald-lt);
   background: var(--emerald-pale); display: inline-block;
-  padding: 0.3rem 0.9rem; border-radius: 2px;
-  margin-bottom: 2rem;
+  padding: 0.25rem 0.75rem; border-radius: 3px;
+  margin-bottom: 1.2rem;
 }
 .edu-title {
-  font-family: var(--display); font-size: 1.7rem; font-weight: 700;
-  line-height: 1.15; color: var(--ink); margin-bottom: 0.8rem;
+  font-family: var(--display); font-size: 1.3rem; font-weight: 700;
+  line-height: 1.2; color: var(--ink); margin-bottom: 0.5rem;
 }
 .edu-title em { font-weight: 400; color: var(--emerald); }
 .edu-school {
-  font-family: var(--body); font-size: 0.78rem; font-weight: 300;
-  letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist);
+  font-family: var(--body); font-size: 0.7rem; font-weight: 300;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--mist);
+  line-height: 1.5;
 }
 .work-card {
-  border: 2px solid var(--emerald-pale);
-  animation: workPulse 3s ease-in-out infinite;
+  border: 1px solid var(--emerald-pale);
 }
-.work-card .edu-tag { font-size: 0.85rem; padding: 0.4rem 1.2rem; letter-spacing: 0.12em; }
-.work-card .edu-title { font-size: 2.4rem; }
-.work-card .edu-school { font-size: 0.95rem; font-weight: 400; letter-spacing: 0.06em; color: var(--ink-soft); }
-@keyframes workPulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(26,92,69,0.0); }
-  50% { box-shadow: 0 8px 32px rgba(26,92,69,0.12); }
+.work-card .edu-tag { font-size: 0.7rem; padding: 0.3rem 0.85rem; letter-spacing: 0.1em; }
+.work-card .edu-title { font-size: 1.3rem; }
+.work-card .edu-school { font-size: 0.75rem; font-weight: 400; letter-spacing: 0.06em; color: var(--ink-soft); }
+.work-intro {
+  font-family: var(--body); font-size: 0.9rem; line-height: 1.8;
+  color: var(--ink-soft); max-width: 54rem; margin: 0 0 1.5rem;
+}
+.work-desc {
+  font-family: var(--body); font-size: 0.78rem; line-height: 1.75;
+  color: var(--ink-soft); margin-top: 0.9rem;
 }
 
 /* SKILLS */
@@ -996,7 +1001,8 @@ footer {
 
 /* card + button hover animations */
 .cc, .edu-c, .prog-card { transition: transform 0.45s cubic-bezier(.22,.61,.36,1), box-shadow 0.45s ease, border-color 0.3s ease; }
-.cc:hover, .edu-c:hover, .prog-card:hover { transform: translateY(-6px); }
+.cc:hover, .prog-card:hover { transform: translateY(-6px); }
+.edu-c:hover { transform: translateY(-2px); }
 .btn-a { animation: pulseGold 2.6s infinite; }
 .h-c2 { animation: floaty 8s ease-in-out infinite; }
 .h-c1 { animation: floaty 9s ease-in-out infinite; }
@@ -1042,7 +1048,7 @@ footer {
   .hr { margin: 0 1.5rem; }
   section { padding: 4rem 1.5rem; }
   .sl { gap: 1rem; margin-bottom: 2.8rem; }
-  .st { font-size: clamp(1.35rem, 6.5vw, 2.2rem); padding: 0.7rem 1.3rem; }
+  .st { font-size: clamp(1.2rem, 5.5vw, 1.9rem); padding: 0.6rem 1.1rem; }
 
   /* keep the desktop-style multi-column structure on tablets / large phones */
   #about { grid-template-columns: 1fr 1.15fr; gap: 3rem; padding: 3rem 1.5rem 4rem; }
@@ -1051,13 +1057,13 @@ footer {
   .kv2 { font-size: 0.9rem; }
 
   #research .wrap { padding: 4rem 1.5rem; }
-  .research-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  .research-grid { grid-template-columns: 1fr; gap: 1.2rem; }
   .rp { padding: 1.5rem; }
 
-  #education { padding: 4rem 1.5rem; }
+  #education { padding: 3rem 1.5rem; }
   .edu-row { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
-  .edu-c { padding: 2.2rem 1.8rem; }
-  .edu-title { font-size: 1.45rem; }
+  .edu-c { padding: 1.8rem 1.5rem; }
+  .edu-title { font-size: 1.15rem; }
 
   #skills { padding: 4rem 1.5rem; }
   .skill-row { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
@@ -1093,7 +1099,7 @@ footer {
 @media (max-width: 640px) {
   #about { grid-template-columns: 1fr; gap: 2.4rem; }
   .research-grid { grid-template-columns: 1fr; }
-  .edu-row { grid-template-columns: 1fr; }
+  .edu-row { grid-template-columns: 1fr; gap: 0.8rem; }
   .skill-row { grid-template-columns: 1fr; }
   .cg { grid-template-columns: 1fr; }
   .h-name { font-size: clamp(2.2rem, 11vw, 4rem); }
@@ -1210,11 +1216,25 @@ footer {
 <!-- WORK EXPERIENCE -->
 <section id="work">
   <div class="sl rv" style="margin-bottom:1.5rem;"><h2 class="st">Work Experience</h2></div>
+  <p class="work-intro rv d1">My journey at Narmada Saving &amp; Credit Co-operative Ltd. — from Accounts Intern to Accountant — built on consistent performance, dedication, and continuous professional growth.</p>
   <div class="edu-row">
     <div class="edu-c work-card rv d1">
-      <span class="edu-tag">19 March 2024 – Present</span>
+      <span class="edu-tag">18 Dec 2023 – 28 Feb 2024</span>
+      <h3 class="edu-title">Accounts Intern</h3>
+      <p class="edu-school">Narmada Saving &amp; Credit Co-operative Ltd.</p>
+      <p class="work-desc">Completed an unpaid internship, gaining hands-on experience in accounting operations, record-keeping, and financial administration.</p>
+    </div>
+    <div class="edu-c work-card rv d2">
+      <span class="edu-tag">19 Mar 2024 – 17 Aug 2025</span>
+      <h3 class="edu-title">Junior Accountant</h3>
+      <p class="edu-school">Narmada Saving &amp; Credit Co-operative Ltd.</p>
+      <p class="work-desc">Appointed by management after successfully completing the internship; supported day-to-day accounting, bookkeeping, and reporting.</p>
+    </div>
+    <div class="edu-c work-card rv d3">
+      <span class="edu-tag">17 Aug 2025 – Present</span>
       <h3 class="edu-title">Accountant</h3>
       <p class="edu-school">Narmada Saving &amp; Credit Co-operative Ltd.</p>
+      <p class="work-desc">Promoted in recognition of dedication, strong performance, and professional development. Now responsible for accounting operations and financial reporting.</p>
     </div>
   </div>
 </section>
@@ -1233,13 +1253,6 @@ footer {
         <h3 class="rp-title">Impact of Emotional Branding on Customer Purchasing Decisions for Nepalese Shoe Brands</h3>
         <p class="rp-meta"><b>Author:</b> Hari Lal Kandel &nbsp;·&nbsp; <b>Co-author:</b> Diwash Regmi</p>
         <p class="rp-pub">Published in <em>Valley State Research Review, Volume 2, Issue 1</em>. Presented at OCEM&#39;s 2nd International Conference on Innovations for a Sustainable Future, January 2026.</p>
-      </article>
-
-      <article class="rp rv d3">
-        <span class="rp-tag">Research Paper</span>
-        <h3 class="rp-title">Factors Influencing Consumer Preferences for Beer Brands in Bharatpur Metropolis</h3>
-        <p class="rp-meta"><b>Co-author:</b> Hari Lal Kandel &nbsp;·&nbsp; <b>Author:</b> Diwash Regmi</p>
-        <p class="rp-pub">Published in <em>Himalayan Journal of Multidisciplinary Research, Volume 1, Issue 1</em>. Presented at OCEM&#39;s 2nd International Conference, January 2026.</p>
       </article>
     </div>
   </div>
@@ -1260,14 +1273,6 @@ footer {
       <p class="ci">OCEM's 2nd International Conference on Innovations for a Sustainable Future</p>
       <span class="cd">9th–10th January 2026</span>
       <button class="btn-view" onclick="openLightbox('cert-4.jpg')">View Certificate</button>
-    </div>
-
-    <div class="cc rv-s d2">
-      <span class="ct">Certificate of Presentation</span>
-      <h4 class="cn">Factors Influencing Consumer Preferences for Beer Brands</h4>
-      <p class="ci">OCEM's 2nd International Conference on Innovations for a Sustainable Future</p>
-      <span class="cd">9th–10th January 2026</span>
-      <button class="btn-view" onclick="openLightbox('cert-3.jpg')">View Certificate</button>
     </div>
 
     <div class="cc rv-s d7">
@@ -1515,7 +1520,7 @@ footer {
 
 <!-- FOOTER -->
 <footer>
-  <p class="fc">© 2025 <span class="fc-em">Hari Lal Kandel</span></p>
+  <p class="fc">© 2026 <span class="fc-em">Hari Lal Kandel</span></p>
   <p class="fc">Bharatpur, Chitwan · Nepal</p>
 </footer>
 
@@ -1591,7 +1596,6 @@ updateBtt();
 // Lightbox functionality
 const certificates = [
   {src: 'cert-4.jpg', type: 'Certificate of Presentation', title: 'Impact of Emotional Branding on Customer Purchasing Decisions for Nepalese Shoe Brands', issuer: "OCEM's 2nd International Conference on Innovations for a Sustainable Future", date: '9th–10th January 2026'},
-  {src: 'cert-3.jpg', type: 'Certificate of Presentation', title: 'Factors Influencing Consumer Preferences for Beer Brands', issuer: "OCEM's 2nd International Conference on Innovations for a Sustainable Future", date: '9th–10th January 2026'},
   {src: 'cert-2.jpg', type: 'Certificate of Recognition', title: 'Event Coordinator, "Augmented Simulation of National Insurance Meet-2026"', issuer: 'Department of Soft Skills & Training, Valley State College, Chitwan', date: 'Event: 4th & 5th January 2026 · Issued: 5th January 2026'},
   {src: 'National Stock Pitching -2026.jpeg', type: '1st Runner-Up', title: 'National Stock Pitching Competition-2026 — Provincial Round', issuer: "Stock Broker's Association of Nepal (SBAM)", date: '2026'},
   {src: 'Nepal Sharemarket Training.jpeg', type: 'Certificate of Contribution', title: 'Trainer — Nepal Share Market Workshop (Beginner Level)', issuer: 'Organized by Valley State College (VSC) for the Students of Aroma College', date: '1st January, 2025'},
