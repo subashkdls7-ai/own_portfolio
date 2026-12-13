@@ -334,6 +334,19 @@ section { padding: 5rem 4rem; }
   display: grid; grid-template-columns: 1fr;
   gap: 1.5rem; align-items: stretch;
 }
+.research-photo {
+  margin-top: 2rem; max-width: 560px;
+}
+.research-photo img {
+  width: 100%; aspect-ratio: 4/3; object-fit: cover;
+  display: block; cursor: pointer;
+  border-radius: 14px; border: 1px solid var(--border);
+  transition: transform 0.4s cubic-bezier(.22,.61,.36,1), box-shadow 0.4s;
+}
+.research-photo img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 46px rgba(26,92,69,0.16);
+}
 .rp {
   max-width: 560px;
   background: #fff;
@@ -770,9 +783,7 @@ section { padding: 5rem 4rem; }
 .prog-gallery-4 {
   grid-template-columns: 1fr 1fr 1fr 1fr;
 }
-.prog-gallery-4 img:nth-child(1),
-.prog-gallery-4 img:nth-child(2),
-.prog-gallery-4 img:nth-child(3) {
+.prog-gallery-4 img:not(:nth-child(4n)) {
   border-right: 1px solid var(--border);
 }
 .prog-gallery-5 {
@@ -1255,6 +1266,10 @@ footer {
         <p class="rp-pub">Published in <em>Valley State Research Review, Volume 2, Issue 1</em>. Presented at OCEM&#39;s 2nd International Conference on Innovations for a Sustainable Future, January 2026.</p>
       </article>
     </div>
+
+    <div class="research-photo rv d3">
+      <img src="Research Presentation.jpeg" alt="Research Presentation at OCEM's 2nd International Conference" loading="lazy" onclick="openProgLightbox(this)">
+    </div>
   </div>
 </section>
 
@@ -1366,10 +1381,11 @@ footer {
         <h3 class="prog-title">Presentations, Speeches &amp; Peer Mentorship</h3>
         <p class="prog-organizer">Giving presentations, delivering speeches, and mentoring peers, while developing strong communication, leadership, and teamwork skills.</p>
       </div>
-      <div class="prog-gallery prog-gallery-3">
+      <div class="prog-gallery prog-gallery-4">
         <img src="Peer to peer Mentorship.jpg" alt="Peer-to-Peer Mentorship Session" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Presentation in Classroom.jpg" alt="Classroom Presentation" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Speech Given.jpeg" alt="Delivering a Speech" loading="lazy" onclick="openProgLightbox(this)">
+        <img src="Presentaion .jpeg" alt="Presentation Session" loading="lazy" onclick="openProgLightbox(this)">
       </div>
     </div>
 
@@ -1382,6 +1398,18 @@ footer {
       <div class="prog-gallery">
         <img src="nspc-present.jpg" alt="NSPC-2026 Presentation" loading="lazy" onclick="openProgLightbox(this)">
         <img src="nspc-event.jpg" alt="NSPC-2026 Event" loading="lazy" onclick="openProgLightbox(this)">
+      </div>
+    </div>
+
+    <div class="prog-card rv rv-r d2">
+      <div class="prog-card-header">
+        <span class="prog-tag">Competition</span>
+        <h3 class="prog-title">National Stock Pitching Competition NSPC-2025</h3>
+        <p class="prog-organizer">Kusom Finance Club (KFC)</p>
+      </div>
+      <div class="prog-gallery">
+        <img src="stock pitching Competion .jpeg" alt="NSPC-2025 Stock Pitching Competition" loading="lazy" onclick="openProgLightbox(this)">
+        <img src="stock pitching Competion .jpeg 1.jpeg" alt="NSPC-2025 Competition Presentation" loading="lazy" onclick="openProgLightbox(this)">
       </div>
     </div>
 
@@ -1417,13 +1445,15 @@ footer {
         <h3 class="prog-title">Glimpses of Capital Visit 2025</h3>
         <p class="prog-organizer">An insightful journey exploring Nepal's business landscape through visits to NEPSE, meeting CEO Chudamani Chapagain, along with Siddhartha Hospitality, DishHome, and Kantipur Media.</p>
       </div>
-      <div class="prog-gallery prog-gallery-5">
+      <div class="prog-gallery prog-gallery-4">
         <img src="Nepse Single Photo.jpeg" alt="NEPSE Nepal Stock Exchange" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Meet.jpeg" alt="Meet with NEPSE CEO Chudamani Chapagain" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Nepse Visit Group Photo.jpeg" alt="NEPSE Visit Group Photo" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Dishhome Visit.jpeg" alt="DishHome Visit" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Siddhartha Group.jpeg" alt="Siddhartha Hospitality Group" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Visit Group Kantipur Media.jpeg" alt="Kantipur Media Visit Group Photo" loading="lazy" onclick="openProgLightbox(this)">
+        <img src="Industrial visist.jpeg" alt="Industrial Visit" loading="lazy" onclick="openProgLightbox(this)">
+        <img src="Industrial visist.jpeg 1.jpeg" alt="Industrial Visit Group Photo" loading="lazy" onclick="openProgLightbox(this)">
       </div>
     </div>
   </div>
