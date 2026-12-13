@@ -334,19 +334,6 @@ section { padding: 5rem 4rem; }
   display: grid; grid-template-columns: 1fr;
   gap: 1.5rem; align-items: stretch;
 }
-.research-photo {
-  margin-top: 2rem; max-width: 560px;
-}
-.research-photo img {
-  width: 100%; aspect-ratio: 4/3; object-fit: cover;
-  display: block; cursor: pointer;
-  border-radius: 14px; border: 1px solid var(--border);
-  transition: transform 0.4s cubic-bezier(.22,.61,.36,1), box-shadow 0.4s;
-}
-.research-photo img:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 46px rgba(26,92,69,0.16);
-}
 .rp {
   max-width: 560px;
   background: #fff;
@@ -785,6 +772,9 @@ section { padding: 5rem 4rem; }
 }
 .prog-gallery-4 img:not(:nth-child(4n)) {
   border-right: 1px solid var(--border);
+}
+.prog-gallery-feature img:last-child {
+  grid-column: 1 / -1;
 }
 .prog-gallery-5 {
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -1266,10 +1256,6 @@ footer {
         <p class="rp-pub">Published in <em>Valley State Research Review, Volume 2, Issue 1</em>. Presented at OCEM&#39;s 2nd International Conference on Innovations for a Sustainable Future, January 2026.</p>
       </article>
     </div>
-
-    <div class="research-photo rv d3">
-      <img src="Research Presentation.jpeg" alt="Research Presentation at OCEM's 2nd International Conference" loading="lazy" onclick="openProgLightbox(this)">
-    </div>
   </div>
 </section>
 
@@ -1431,11 +1417,12 @@ footer {
         <h3 class="prog-title">OCEM's 2nd International Conference on Innovation for Sustainable Future: Advancing Green Technologies and Multidisciplinary Research Trends</h3>
         <p class="prog-organizer">OCEM</p>
       </div>
-      <div class="prog-gallery prog-gallery-4">
+      <div class="prog-gallery prog-gallery-4 prog-gallery-feature">
         <img src="OCEM'S 2nd International Conference.jpeg" alt="OCEM International Conference" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Research Presentation 1.jpeg" alt="Research Presentation" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Presentation 2.jpeg" alt="Presentation 2" loading="lazy" onclick="openProgLightbox(this)">
         <img src="Pic 3.jpeg" alt="Conference Activity" loading="lazy" onclick="openProgLightbox(this)">
+        <img src="Research Presentation.jpeg" alt="Research Presentation" loading="lazy" onclick="openProgLightbox(this)">
       </div>
     </div>
 
